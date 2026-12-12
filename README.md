@@ -1,4 +1,4 @@
-             Claude Theft Auto
+Claude Theft Auto
 
 <p align="center">
   **Grand Theft Auto VI — Android Port**
